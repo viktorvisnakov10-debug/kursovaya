@@ -1,0 +1,322 @@
+[
+  {
+    "title": "Cyberpunk 2077",
+    "genre": "RPG",
+    "price": 1999,
+    "description": "В Найт-Сити наёмник Ви ищет способ избавиться от чипа с чужой личностью. Стиль прохождения зависит от имплантов, оружия и навыков взлома.",
+    "requirements": "64-разрядные процессор и операционная система · ОС: 64-bit Windows 10 · Процессор: Core i7-6700 or Ryzen 5 1600 · Оперативная память: 12 GB ОЗУ · Видеокарта: GeForce GTX 1060 6GB or Radeon RX 580 8GB or Arc A380 · DirectX: версии 12 · Место на диске: 70 GB",
+    "cover": "assets/covers/1091500.jpg"
+  },
+  {
+    "title": "ELDEN RING",
+    "genre": "RPG",
+    "price": 3499,
+    "description": "Исследуйте Междуземье верхом, открывайте подземелья и подбирайте оружие против каждого босса. К сложной схватке можно вернуться позже.",
+    "requirements": "64-разрядные процессор и операционная система · ОС: Windows 10 · Процессор: INTEL CORE I5-8400 or AMD RYZEN 3 3300X · Оперативная память: 12 GB ОЗУ · Видеокарта: NVIDIA GEFORCE GTX 1060 3 GB or AMD RADEON RX 580 4 GB · DirectX: версии 12 · Место на диске: 60 GB · Звуковая карта: Windows Compatible Audio Device",
+    "cover": "assets/covers/1245620.jpg"
+  },
+  {
+    "title": "Baldur's Gate 3",
+    "genre": "RPG",
+    "price": 2999,
+    "description": "Соберите отряд и решите, как справиться с паразитом иллитидов. Исход разговора зависит от бросков костей, а в бою важна позиция каждого спутника.",
+    "requirements": "64-разрядные процессор и операционная система · ОС: Windows 10 64-bit · Процессор: Intel I5 4690 / AMD FX 8350 / Snapdragon X Elite · Оперативная память: 8 GB ОЗУ · Видеокарта: Nvidia GTX 970 / RX 480 / Intel Arc A380 / Qualcomm Adreno X1 (4GB+ of VRAM) · DirectX: версии 11 · Место на диске: 150 GB",
+    "cover": "assets/covers/1086940.jpg"
+  },
+  {
+    "title": "Red Dead Redemption 2",
+    "genre": "Приключения",
+    "price": 2499,
+    "description": "Артур Морган пытается сохранить верность своей банде на закате эпохи Дикого Запада. Между заданиями можно охотиться, ловить рыбу и исследовать поселения.",
+    "requirements": "64-разрядные процессор и операционная система · ОС: Windows 10 - 64-bit · Процессор: Intel® Core™ i5-2500K / AMD FX-6300 · Оперативная память: 8 GB ОЗУ · Видеокарта: Nvidia GeForce GTX 770 2GB / AMD Radeon R9 280 3GB · Сеть: Широкополосное подключение к интернету · Место на диске: 150 GB · Звуковая карта: Direct X Compatible",
+    "cover": "assets/covers/1174180.jpg"
+  },
+  {
+    "title": "Ведьмак 3: Дикая Охота — Обновлённое издание",
+    "genre": "RPG",
+    "price": 1299,
+    "description": "Геральт разыскивает Цири в разорённых войной землях. Следы чудовищ, показания жителей и записи бестиария помогают подготовиться к охоте.",
+    "requirements": "ОС: 64-bit Windows 11 · Процессор: Core i5-8400 / Ryzen 5 2600 · Оперативная память: 12 GB ОЗУ · Видеокарта: GeForce GTX 1660 / Radeon RX 5500 XT 8GB / Arc A580 · Место на диске: 60 SSD GB",
+    "cover": "assets/covers/292030.jpg"
+  },
+  {
+    "title": "Assassin's Creed Valhalla",
+    "genre": "Приключения",
+    "price": 1899,
+    "description": "Эйвор ведёт клан из Норвегии в Англию. Заключайте союзы с местными правителями и развивайте поселение на берегу реки.",
+    "requirements": "64-разрядные процессор и операционная система · ОС: Windows 10 (versions 64 bits uniquement) · Процессор: AMD Ryzen 3 1200 3.1 GHz / Intel Core i5-4460 3.2 GHz · Оперативная память: 8 GB ОЗУ · Видеокарта: AMD R9 380 /NVIDIA GeForce GTX 960 · DirectX: версии 12 · Место на диске: 160 GB",
+    "cover": "assets/covers/2208920.jpg"
+  },
+  {
+    "title": "Stardew Valley",
+    "genre": "Симуляторы",
+    "price": 599,
+    "description": "Начните с заросшего участка и нескольких семян. Смена сезонов определяет урожай, распорядок дня и встречи с соседями.",
+    "requirements": "ОС *: Windows Vista or greater · Процессор: 2 Ghz · Оперативная память: 2 GB ОЗУ · Видеокарта: 256 mb video memory, shader model 3.0+ · DirectX: версии 10 · Место на диске: 500 MB",
+    "cover": "assets/covers/413150.jpg"
+  },
+  {
+    "title": "Hollow Knight",
+    "genre": "Платформеры",
+    "price": 499,
+    "description": "По дорожкам под Дёртмутом рыцарь спускается в забытое королевство насекомых. Новые способности открывают ранее недоступные маршруты.",
+    "requirements": "64-разрядные процессор и операционная система · ОС: Windows 10 version 21H1 (build 19043) or newer · Процессор: Intel Core i3-3240, AMD FX-4300 · Оперативная память: 4 GB ОЗУ · Видеокарта: GeForce GTX 560 Ti (1GB), Radeon HD 7750 (1GB) · DirectX: версии 10 · Место на диске: 9 GB",
+    "cover": "assets/covers/367520.jpg"
+  },
+  {
+    "title": "Terraria",
+    "genre": "Выживание",
+    "price": 399,
+    "description": "Копайте шахты, стройте дома и создавайте снаряжение из добытых ресурсов. За победы над боссами мир открывает новые материалы и испытания.",
+    "requirements": "ОС: Windows XP, Vista, 7  · Процессор: с тактовой частотой 1,6 ГГц  · Оперативная память: 512 МБ · Жесткий диск: 200 МБ свободного места  · Видеокарта: со 128 МБ видеопамяти и поддержкой шейдеров 1.1  · DirectX®: 9.0c или новее",
+    "cover": "assets/covers/105600.jpg"
+  },
+  {
+    "title": "Hades",
+    "genre": "Экшен",
+    "price": 899,
+    "description": "Загрей пытается выбраться из подземного царства отца. После каждой попытки меняются комнаты, дары богов и разговоры с обитателями дома.",
+    "requirements": "ОС *: Windows 7 SP1 · Процессор: Dual Core 2.4 GHz · Оперативная память: 4 GB ОЗУ · Видеокарта: 1GB VRAM / DirectX 10+ support · Место на диске: 15 GB",
+    "cover": "assets/covers/1145360.jpg"
+  },
+  {
+    "title": "Portal 2",
+    "genre": "Головоломки",
+    "price": 399,
+    "description": "Соединяйте стены порталами, перенаправляйте лазеры и используйте инерцию. Для двух игроков предусмотрена отдельная серия испытаний.",
+    "requirements": "ОС *: Windows 7/Vista/XP · Процессор: Pentium 4 с тактовой частотой 3 ГГц, Dual Core 2.0 (или выше) или AMD64X2 (или выше) · Оперативная память: 2 GB ОЗУ · Видеокарта: Видеокарта должна иметь не менее 128 МБ видеопамяти и поддерживать пиксельные шейдеры 2.0b (ATI Radeon X800 или выше/ NVIDIA GeForce 7600 или выше/ Intel HD Graphics 2000 или выше). · DirectX: версии 9.0c · Место на диске: 8 GB · Звуковая карта: Совместимая с DirectX 9.0c",
+    "cover": "assets/covers/620.jpg"
+  },
+  {
+    "title": "Portal",
+    "genre": "Головоломки",
+    "price": 249,
+    "description": "В испытательных камерах Aperture Science нужно найти выход с помощью двух связанных порталов и законов движения.",
+    "requirements": "Процессор 1,7 ГГц, 512 МБ оперативной памяти, видеокарта с поддержкой DirectX® 8.1 (требуется поддержка SSE), Windows® 7 (32/64-разрядная)/Vista/XP, мышь, клавиатура, подключение к Интернету\n\nРекомендуемые: Процессор Pentium 4 (3 ГГц или лучше), 1 ГБ оперативной памяти, видеокарта с поддержкой DirectX® 9, Windows® 7 (32/64-разрядная)/Vista/XP, мышь, клавиатура, подключение к Интернету",
+    "cover": "assets/covers/400.jpg"
+  },
+  {
+    "title": "Left 4 Dead 2",
+    "genre": "Шутеры",
+    "price": 349,
+    "description": "Четыре выживших пробираются к эвакуации сквозь заражённые города. Прикройте товарища, пока он лечится или открывает путь группе.",
+    "requirements": "ОС *: Windows® 7 32/64-bit / Vista 32/64 / XP · Процессор: Pentium 4 3.0GHz · Оперативная память: 2 GB ОЗУ · Видеокарта: Video card with 128 MB, Shader model 2.0. ATI X800, NVidia 6600 or better · DirectX: версии 9.0c · Место на диске: 13 GB · Звуковая карта: DirectX 9.0c compatible sound card",
+    "cover": "assets/covers/550.jpg"
+  },
+  {
+    "title": "Ori and the Will of the Wisps",
+    "genre": "Платформеры",
+    "price": 699,
+    "description": "Вместе с Ори пройдите через лес Нивен. Для длинных прыжков придётся связывать рывки и отталкивания от снарядов.",
+    "requirements": "ОС: Windows 10 Version 18362.0 or higher · Процессор: AMD Athlon X4 | Intel Core i5 4460 · Оперативная память: 8 GB ОЗУ · Видеокарта: Nvidia GTX 950 | AMD R7 370 · DirectX: версии 11 · Место на диске: 20 GB",
+    "cover": "assets/covers/1057090.jpg"
+  },
+  {
+    "title": "Deep Rock Galactic",
+    "genre": "Шутеры",
+    "price": 799,
+    "description": "Команда космических шахтёров добывает минералы в разрушаемых пещерах. У каждого класса есть свой способ добраться до трудного участка.",
+    "requirements": "64-разрядные процессор и операционная система · ОС *: Windows 7 64 Bit · Процессор: Intel i5, 3rd gen (or equivalent) · Оперативная память: 6 GB ОЗУ · Видеокарта: NVIDIA GeForce GTX 660 or AMD Radeon HD 7870 · DirectX: версии 11 · Сеть: Широкополосное подключение к интернету · Место на диске: 3 GB",
+    "cover": "assets/covers/548430.jpg"
+  },
+  {
+    "title": "XCOM 2",
+    "genre": "Стратегии",
+    "price": 799,
+    "description": "Руководите сопротивлением на захваченной Земле. Решите, какие технологии исследовать на базе и как вывести отряд с задания без потерь.",
+    "requirements": "ОС *: Windows® 7, 64-bit · Процессор: Intel Core 2 Duo E4700 2.6 GHz or AMD Phenom 9950 Quad Core 2.6 GHz · Оперативная память: 4 GB ОЗУ · Видеокарта: 1GB ATI Radeon HD 5770, 1GB NVIDIA GeForce GTX 460 or better · DirectX: версии 11 · Место на диске: 45 GB · Звуковая карта: DirectX compatible sound card",
+    "cover": "assets/covers/268500.jpg"
+  },
+  {
+    "title": "Project Zomboid",
+    "genre": "Выживание",
+    "price": 749,
+    "description": "Планируйте вылазки из убежища в заражённом округе. Шум привлекает зомби, а еда и лекарства постепенно заканчиваются.",
+    "requirements": "OS: Windows 10 / 11 - 64 Bit\t · 64bit OS required\t · Processor: Intel 2.77GHz Quad-core\t · Memory: 8Gb Ram\t · Hard Disk Space: 10Gb\t · Video Card: Dedicated graphics card with 4 GB of VRAM minimum, OpenGL 2.1 and GLSL 1.2 support (generally 2012 or newer)         · Sound: FMOD compatible sound card\t",
+    "cover": "assets/covers/108600.jpg"
+  },
+  {
+    "title": "Palworld",
+    "genre": "Выживание",
+    "price": 1399,
+    "description": "Приручайте необычных существ и распределяйте между ними работу на базе. Для путешествия в новый регион подберите подходящую команду.",
+    "requirements": "64-разрядные процессор и операционная система · ОС: Windows 10 (64-Bit) · Процессор: Intel Core i5-9400F · Оперативная память: 16 GB ОЗУ · Видеокарта: GeForce GTX 1660 · DirectX: версии 11 · Сеть: Широкополосное подключение к интернету · Место на диске: 40 GB",
+    "cover": "assets/covers/1623730.jpg"
+  },
+  {
+    "title": "HELLDIVERS 2",
+    "genre": "Шутеры",
+    "price": 2199,
+    "description": "Высадитесь на враждебной планете, выполните задачу и доберитесь до эвакуации. При вызове поддержки учитывайте положение товарищей.",
+    "requirements": "64-разрядные процессор и операционная система · ОС: Windows 10 · Процессор: Intel Core i7-4790K or AMD Ryzen 5 1500X · Оперативная память: 8 GB ОЗУ · Видеокарта: NVIDIA GeForce GTX 1050 Ti or AMD Radeon RX 470 · Место на диске: 135 GB",
+    "cover": "assets/covers/553850.jpg"
+  },
+  {
+    "title": "Valheim",
+    "genre": "Выживание",
+    "price": 699,
+    "description": "Срубите первый дом, постройте корабль и отправляйтесь за океан. Для охоты на каждого древнего противника понадобится особое снаряжение.",
+    "requirements": "64-разрядные процессор и операционная система · ОС: Windows 10 or later · Процессор: 2.6 GHz Quad Core or similar · Оперативная память: 8 GB ОЗУ · Видеокарта: GeForce GTX 950 or Radeon HD 7970 · DirectX: версии 11 · Место на диске: 1 GB",
+    "cover": "assets/covers/892970.jpg"
+  },
+  {
+    "title": "Black Myth: Wukong",
+    "genre": "Экшен",
+    "price": 3199,
+    "description": "Воин с посохом идёт по следам легенд о Царе обезьян. В поединках можно менять стойки, применять заклинания и превращаться.",
+    "requirements": "64-разрядные процессор и операционная система · ОС: Windows 10 64-bit · Процессор: Intel Core i5-8400 / AMD Ryzen 5 1600 · Оперативная память: 16 GB ОЗУ · Видеокарта: NVIDIA GeForce GTX 1060 6GB / AMD Radeon RX 580 8GB · DirectX: версии 11 · Место на диске: 130 GB · Звуковая карта: Windows Compatible Audio Device",
+    "cover": "assets/covers/2358720.jpg"
+  },
+  {
+    "title": "Sekiro: Shadows Die Twice - GOTY Edition",
+    "genre": "Экшен",
+    "price": 2499,
+    "description": "Волк ищет похищенного господина в Японии эпохи Сэнгоку. Вовремя отражённый удар нарушает равновесие врага и открывает путь к решающей атаке.",
+    "requirements": "ОС *: Windows 7 64-bit | Windows 8 64-bit | Windows 10 64-bit · Процессор: Intel Core i3-2100 | AMD FX-6300 · Оперативная память: 4 GB ОЗУ · Видеокарта: NVIDIA GeForce GTX 760 | AMD Radeon HD 7950 · DirectX: версии 11 · Сеть: Широкополосное подключение к интернету · Место на диске: 25 GB · Звуковая карта: DirectX 11 Compatible",
+    "cover": "assets/covers/814380.jpg"
+  },
+  {
+    "title": "Balatro",
+    "genre": "Стратегии",
+    "price": 549,
+    "description": "Собирайте карточные комбинации и усиливайте их джокерами. Порядок множителей способен изменить итоговый счёт за один ход.",
+    "requirements": "64-разрядные процессор и операционная система · ОС *: Windows 7, 8, 10, 11 x64 · Процессор: Intel Core i3 · Оперативная память: 1 GB ОЗУ · Видеокарта: OpenGL 2.1 compatible graphics card, integrated graphics · Место на диске: 150 MB",
+    "cover": "assets/covers/2379780.jpg"
+  },
+  {
+    "title": "RimWorld",
+    "genre": "Стратегии",
+    "price": 1199,
+    "description": "Постройте колонию после кораблекрушения. У поселенцев разные навыки и отношения, поэтому даже обычная зима требует продуманного плана.",
+    "requirements": "ОС *: Windows 7 · Процессор: Core 2 Duo · Оперативная память: 4 GB ОЗУ · Видеокарта: Intel HD Graphics 4000 or other shader model 4.0 · Место на диске: 1 GB",
+    "cover": "assets/covers/294100.jpg"
+  },
+  {
+    "title": "Resident Evil Village",
+    "genre": "Хоррор",
+    "price": 1799,
+    "description": "Итан ищет дочь в отрезанной от мира деревне. Исследуйте дома, решайте загадки и экономьте боеприпасы перед встречей с хозяевами этих земель.",
+    "requirements": "64-разрядные процессор и операционная система · ОС: Windows 10 (64 bit) · Процессор: AMD Ryzen 3 1200  ／ Intel Core i5-7500 · Оперативная память: 8 GB ОЗУ · Видеокарта: AMD Radeon RX 560 with 4GB VRAM ／ NVIDIA GeForce GTX 1050 Ti with 4GB VRAM · DirectX: версии 12",
+    "cover": "assets/covers/1196590.jpg"
+  },
+  {
+    "title": "Resident Evil 4",
+    "genre": "Хоррор",
+    "price": 2399,
+    "description": "Леон отправляется в испанскую деревню за пропавшей дочерью президента. В бою пригодятся точные выстрелы, парирование и продуманный запас патронов.",
+    "requirements": "64-разрядные процессор и операционная система · ОС: Windows 10 (64 bit) · Процессор: AMD Ryzen 3 1200 / Intel Core i5-7500 · Оперативная память: 8 GB ОЗУ · Видеокарта: AMD Radeon RX 560 with 4GB VRAM / NVIDIA GeForce GTX 1050 Ti with 4GB VRAM · DirectX: версии 12 · Сеть: Широкополосное подключение к интернету",
+    "cover": "assets/covers/2050650.jpg"
+  },
+  {
+    "title": "Monster Hunter: World",
+    "genre": "RPG",
+    "price": 1199,
+    "description": "Выслеживайте крупных чудовищ по следам и изучайте их повадки. Из добычи можно изготовить оружие и броню для следующей охоты.",
+    "requirements": "64-разрядные процессор и операционная система · ОС: Windows 10 (64-bit) · Процессор: Intel Core i5-4460 / Intel Core i3-9100F / AMD FX-6300 / AMD Ryzen 3 3200G · Оперативная память: 8 GB ОЗУ · Видеокарта: NVIDIA GeForce GTX 760 / NVIDIA GeForce GTX 1050 / AMD Radeon R7 260x / AMD Radeon RX 560 · DirectX: версии 11 · Сеть: Широкополосное подключение к интернету · Место на диске: 52 GB · Звуковая карта: DirectSound",
+    "cover": "assets/covers/582010.jpg"
+  },
+  {
+    "title": "Lethal Company",
+    "genre": "Хоррор",
+    "price": 399,
+    "description": "Собирайте металлолом на заброшенных лунах. Пока часть команды исследует комплекс, оператор на корабле следит за сигналами.",
+    "requirements": "64-разрядные процессор и операционная система · ОС: Windows 10 · Процессор: Intel Core i5-7400 CPU @ 3.00GHz ; Shader Model 5 · Видеокарта: NVIDIA GForce GTX 1050 · DirectX: версии 11 · Сеть: Широкополосное подключение к интернету · Место на диске: 4 GB",
+    "cover": "assets/covers/1966720.jpg"
+  },
+  {
+    "title": "Among Us",
+    "genre": "Для компании",
+    "price": 199,
+    "description": "Экипаж выполняет задания и ищет предателя. На собрании участники сопоставляют маршруты и решают, кому можно доверять.",
+    "requirements": "ОС: Windows 10 x32bit · Процессор: INTEL i3-4330 · Оперативная память: 1 GB ОЗУ · Видеокарта: INTEL HD Graphics 4600",
+    "cover": "assets/covers/945360.jpg"
+  },
+  {
+    "title": "Factorio",
+    "genre": "Стратегии",
+    "price": 1499,
+    "description": "Превратите ручную добычу руды в автоматическую производственную линию. Следите за расходом энергии и пропускной способностью конвейеров.",
+    "requirements": "ОС: Windows 11, 10 · Процессор: Quad core 3Ghz+ · Оперативная память: 8 GB ОЗУ · Видеокарта: DirectX 11 capable GPU with 1GB VRAM - GeForce GTX 750 Ti, Radeon R7 360 or Intel UHD Graphics 730 · DirectX: версии 11 · Место на диске: 5 GB",
+    "cover": "assets/covers/427520.jpg"
+  },
+  {
+    "title": "The Forest",
+    "genre": "Выживание",
+    "price": 599,
+    "description": "После авиакатастрофы герой ищет сына на лесистом полуострове. Днём можно укрепить лагерь, ночью придётся его защищать.",
+    "requirements": "ОС *: Windows 7 · Процессор: Intel Dual-Core 2.4 GHz · Оперативная память: 4 GB ОЗУ · Видеокарта: NVIDIA GeForce 8800GT · DirectX: версии 9.0 · Место на диске: 5 GB · Звуковая карта: DirectX®-compatible · Поддержка VR: SteamVR or Oculus PC",
+    "cover": "assets/covers/242760.jpg"
+  },
+  {
+    "title": "Subnautica",
+    "genre": "Выживание",
+    "price": 999,
+    "description": "Спуститесь с аварийной капсулы в океан чужой планеты. Кислород и глубина погружения определяют, насколько далеко удастся исследовать рифы.",
+    "requirements": "64-разрядные процессор и операционная система · ОС *: Windows Vista SP2 or newer, 64-bit · Процессор: Intel Haswell 2 cores / 4 threads @ 2.5Ghz or equivalent · Оперативная память: 4 GB ОЗУ · Видеокарта: Intel HD 4600 or equivalent - This includes most GPUs scoring greater than 950 points in the 3DMark Fire Strike benchmark · DirectX: версии 11 · Место на диске: 20 GB · Поддержка VR: SteamVR. Keyboard or gamepad required",
+    "cover": "assets/covers/264710.jpg"
+  },
+  {
+    "title": "Ready or Not",
+    "genre": "Шутеры",
+    "price": 1899,
+    "description": "Спланируйте вход полицейского отряда в здание. Цель операции — вывести гражданских и задержать подозреваемых с минимальным риском.",
+    "requirements": "64-разрядные процессор и операционная система · ОС: Windows 10, Windows 11 · Процессор: Intel Core i5-4430 / AMD FX-6300 · Оперативная память: 8 GB ОЗУ · Видеокарта: NVIDIA GeForce GTX 960 2GB / AMD Radeon R7 370 2GB · DirectX: версии 11 · Место на диске: 60 GB",
+    "cover": "assets/covers/1144200.jpg"
+  },
+  {
+    "title": "Risk of Rain 2",
+    "genre": "Экшен",
+    "price": 899,
+    "description": "На каждой планете ищите телепорт и собирайте предметы с совместимыми эффектами. Чем дольше длится забег, тем сильнее противники.",
+    "requirements": "64-разрядные процессор и операционная система · ОС *: Windows 7 or newer, 64-bit · Процессор: Intel Core i3-6100 / AMD FX-8350 · Оперативная память: 4 GB ОЗУ · Видеокарта: GTX 580 / AMD HD 7870 · DirectX: версии 11 · Сеть: Широкополосное подключение к интернету · Место на диске: 4 GB",
+    "cover": "assets/covers/632360.jpg"
+  },
+  {
+    "title": "Rust",
+    "genre": "Выживание",
+    "price": 1599,
+    "description": "Начните на берегу с простыми инструментами. Добывайте ресурсы, укрепляйте базу и договаривайтесь с соседями на общем сервере.",
+    "requirements": "64-разрядные процессор и операционная система · ОС: Windows 11 64bit · Процессор: AMD Ryzen 5 1400 or Intel Core i5-6600 · Оперативная память: 12 GB ОЗУ · Видеокарта: AMD Radeon RX 470, NVIDIA GeForce GTX 1060, Intel® Arc™ A580 · DirectX: версии 11 · Сеть: Широкополосное подключение к интернету · Место на диске: 45 GB",
+    "cover": "assets/covers/252490.jpg"
+  },
+  {
+    "title": "Euro Truck Simulator 2",
+    "genre": "Симуляторы",
+    "price": 649,
+    "description": "Перевозите грузы между городами Европы, соблюдайте график и развивайте транспортную компанию на заработанные деньги.",
+    "requirements": "OS: Windows 10 64-bit · Processor: Intel Core i5-6400 or AMD Ryzen 3 1200 or similar · Memory: 8 GB RAM · Graphics: NVIDIA GeForce GTX 660 or AMD Radeon RX 460 or Intel HD 630 (2GB VRAM) · Hard Drive: 25 GB available space (Euro Truck Simulator 2 base game)",
+    "cover": "assets/covers/227300.jpg"
+  },
+  {
+    "title": "Хогвартс. Наследие",
+    "genre": "Приключения",
+    "price": 2499,
+    "description": "Осваивайте заклинания в Хогвартсе, изучайте окрестности школы и раскрывайте тайну древней магии.",
+    "requirements": "64-разрядные процессор и операционная система · ОС: 64-bit Windows 10 · Процессор: Intel Core i5-6600 (3.3Ghz) or AMD Ryzen 5 1400 (3.2Ghz) · Оперативная память: 16 GB ОЗУ · Видеокарта: NVIDIA GeForce GTX 960 4GB or AMD Radeon RX 470 4GB · DirectX: версии 12 · Место на диске: 85 GB",
+    "cover": "assets/covers/990080.jpg"
+  },
+  {
+    "title": "Forza Horizon 5",
+    "genre": "Гонки",
+    "price": 2699,
+    "description": "Подберите автомобиль под асфальт, песок или грязь и участвуйте в фестивальных гонках по дорогам Мексики.",
+    "requirements": "64-разрядные процессор и операционная система · ОС: Windows 10 version 18362.0 or higher · Процессор: Intel i5-4460 or AMD Ryzen 3 1200 · Оперативная память: 8 GB ОЗУ · Видеокарта: NVidia GTX 970, AMD RX 470, OR Intel Arc A380 · DirectX: версии 12 · Сеть: Широкополосное подключение к интернету · Место на диске: 110 GB",
+    "cover": "assets/covers/1551360.jpg"
+  },
+  {
+    "title": "Celeste",
+    "genre": "Платформеры",
+    "price": 599,
+    "description": "Помогите Мэдлин подняться на гору Селеста. Короткие участки требуют точного сочетания прыжка, рывка и захвата стены.",
+    "requirements": "ОС *: Windows 7 or newer · Процессор: Intel Core i3 M380 · Оперативная память: 2 GB ОЗУ · Видеокарта: Intel HD 4000 · DirectX: версии 10 · Место на диске: 1200 MB",
+    "cover": "assets/covers/504230.jpg"
+  },
+  {
+    "title": "Marvel’s Spider-Man Remastered",
+    "genre": "Приключения",
+    "price": 2299,
+    "description": "Питер Паркер защищает Нью-Йорк и пытается сохранить привычную жизнь. Перемещайтесь на паутине между небоскрёбами и используйте гаджеты в бою.",
+    "requirements": "64-разрядные процессор и операционная система · ОС: Windows 10 64-bit · Процессор: Intel Core i3-4160, 3.6 GHz or AMD equivalent · Оперативная память: 8 GB ОЗУ · Видеокарта: NVIDIA GTX 950 or AMD Radeon RX 470 · DirectX: версии 12 · Место на диске: 75 GB",
+    "cover": "assets/covers/1817070.jpg"
+  }
+]
