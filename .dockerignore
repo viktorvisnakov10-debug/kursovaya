@@ -1,0 +1,6 @@
+.local
+.runtime
+.env
+.git
+*.log
+tests

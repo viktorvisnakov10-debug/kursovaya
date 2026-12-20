@@ -1,0 +1,8 @@
+.local/
+.runtime/
+.env
+*.log
+*.ini
+*.sql.gz
+node_modules/
+
