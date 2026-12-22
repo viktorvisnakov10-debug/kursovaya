@@ -13,7 +13,7 @@ $_SESSION['csrf'] ??= bin2hex(random_bytes(24));
 $_SESSION['cart'] ??= [];
 
 function e($s): string {return htmlspecialchars((string)$s, ENT_QUOTES|ENT_SUBSTITUTE,'UTF-8');}
-function rub($n): string {return number_format($n,0,',',' ')." ₽";}
+function rub($n): string {return number_format((float)$n,0,',',' ')." ₽";}
 function param($key): string {
     $v=($_SERVER['REQUEST_METHOD']==='POST'?$_POST:$_GET)[$key]??'';
     return is_string($v)?trim($v):'';
@@ -181,3 +181,4 @@ if ($page==='game' || ($page==='edit' && $id)) {
     $selected=row('SELECT * FROM games WHERE id=?'.($page==='edit'?'':' AND active=1'),[$id]);
     if (!$selected) {http_response_code(404);$page='missing';}
 }
+
