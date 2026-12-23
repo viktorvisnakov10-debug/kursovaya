@@ -4,9 +4,23 @@ byId('toggle').onclick=event=>{
   const active=byId('nav').classList.toggle('open');
   event.currentTarget.setAttribute('aria-expanded',String(active));
 };
-byId('show')?.addEventListener('change',event=>{
-  document.querySelector('[name=password]').type=event.target.checked?'text':'password';
-});
+const auth=document.querySelector('.auth form');
+if(auth){
+  const passwords=auth.querySelectorAll('input[type=password]');
+  const submit=auth.querySelector('button');
+  byId('show').addEventListener('change',event=>{
+    passwords.forEach(field=>field.type=event.target.checked?'text':'password');
+  });
+  auth.addEventListener('submit',event=>{
+    if(submit.disabled) event.preventDefault();
+    submit.disabled=true;
+  });
+  window.addEventListener('pageshow',()=>{
+    submit.disabled=false;
+    byId('show').checked=false;
+    passwords.forEach(field=>field.type='password');
+  });
+}
 const thumbs=document.querySelectorAll('.thumb');
 thumbs.forEach(button=>button.onclick=()=>{
   byId('poster').src=button.querySelector('img').src;
@@ -19,4 +33,14 @@ function updateTime(){
   if(target) target.textContent=hour<5?'Доброй ночи':hour<12?'Доброе утро':hour<18?'Добрый день':'Добрый вечер';
 }
 updateTime();
-setInterval(updateTime,1000);
+let clockTimer=setInterval(updateTime,1000);
+const root=document.documentElement;
+root.classList.toggle('lite',navigator.hardwareConcurrency<=4 || navigator.deviceMemory<=4 || navigator.connection?.saveData===true);
+document.addEventListener('visibilitychange',()=>{
+  root.classList.toggle('paused',document.hidden);
+  clearInterval(clockTimer);
+  if(!document.hidden){
+    updateTime();
+    clockTimer=setInterval(updateTime,1000);
+  }
+});

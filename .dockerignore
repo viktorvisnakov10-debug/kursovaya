@@ -4,3 +4,10 @@
 .git
 *.log
 tests
+Документы
+*.md
+*.bat
+*.cmd
+*.ps1
+*.zip
+.env.*

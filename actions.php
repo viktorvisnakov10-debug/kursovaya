@@ -2,6 +2,8 @@
 declare(strict_types=1);
 
 require __DIR__.'/db.php';
+// У других локальных PHP-проектов могут быть свои сессии на том же хосте.
+session_name('GAMEVOLTSESSID');
 session_start([
     'cookie_httponly'=>true, 'cookie_samesite'=>'Lax', 'use_strict_mode'=>true,
     'cookie_secure'=>isset($_SERVER['HTTPS']) || ($_SERVER['HTTP_X_FORWARDED_PROTO'] ?? '')==='https'
@@ -76,10 +78,19 @@ $error='';
 $note=$_SESSION['note']??'';
 unset($_SESSION['note']);
 if ($_SERVER['REQUEST_METHOD']==='POST') {
-    if (!hash_equals($_SESSION['csrf'],param('csrf'))) {http_response_code(403);exit('Обновите страницу и повторите действие.');}
     try {
         $action=param('action');
+        if (!hash_equals($_SESSION['csrf'],param('csrf'))) {
+            // Старая форма после входа не должна повторно создавать аккаунт.
+            if ($uid && in_array($action,['register','login'],true)) {
+                go($_SESSION['cart']?'cart':'account','Вы уже вошли в аккаунт.');
+            }
+            http_response_code(403);
+            if (!$uid && in_array($action,['register','login'],true)) $page=$action;
+            throw new DomainException('Срок действия формы истёк. Проверьте данные и отправьте её ещё раз.');
+        }
         if (in_array($action,['login','register'],true)) {
+            if ($uid) go('account','Вы уже вошли в аккаунт.');
             $page=$action;
             $email=strtolower(field('email',190));
             if (!filter_var($email,FILTER_VALIDATE_EMAIL)) throw new DomainException('Укажите корректный адрес почты.');
@@ -99,7 +110,8 @@ if ($_SERVER['REQUEST_METHOD']==='POST') {
             session_regenerate_id(true);
             $_SESSION['uid']=(int)$accountId;
             $_SESSION['csrf']=bin2hex(random_bytes(24));
-            go($_SESSION['cart']?'cart':'account');
+            go($_SESSION['cart']?'cart':'account',
+                $action==='register'?'Аккаунт создан. Добро пожаловать в GameVolt!':'Вы вошли в аккаунт.');
         }
         if ($action==='add') {
             game($id);
@@ -147,7 +159,7 @@ if ($_SERVER['REQUEST_METHOD']==='POST') {
                 [$uid,$id,$score,$body,$score,$body]);
             go('game&id='.$id,'Отзыв сохранён.');
         }
-        if (!$admin) {http_response_code(403);exit('Доступ ограничен.');}
+        if (!$admin) {http_response_code(403);$page='forbidden';throw new DomainException('Для этого действия нужны права администратора.');}
         if ($action==='toggle') {
             query('UPDATE games SET active=1-active WHERE id=?',[$id]);
             go('admin','Публикация изменена. У покупателей остались все ключи.');
@@ -157,8 +169,10 @@ if ($_SERVER['REQUEST_METHOD']==='POST') {
             $price=filter_var(param('price'),FILTER_VALIDATE_INT);
             if (!$price || $price<1 || $price>1000000) throw new DomainException('Допустимая цена от 1 до 1 000 000 ₽.');
             $cover=field('cover',500);
-            if (!preg_match('~^assets/covers/[\w.-]+\.(jpg|webp|png|jpeg)$~iD',$cover) &&
-                !(filter_var($cover,FILTER_VALIDATE_URL) && str_starts_with($cover,'https://'))) throw new DomainException('Нужна HTTPS-ссылка на обложку.');
+            $localCover=preg_match('~^assets/covers/[\w.-]+\.(jpg|webp|png|jpeg)$~iD',$cover)
+                && is_file(__DIR__.'/public/'.$cover);
+            if (!$localCover && !(filter_var($cover,FILTER_VALIDATE_URL) && str_starts_with($cover,'https://')))
+                throw new DomainException('Укажите HTTPS-ссылку или существующую обложку из assets/covers/.');
             $data=[field('title',120),field('genre',90),$price,field('description',4000),field('requirements',4000),$cover];
             if ($id) query('UPDATE games SET title=?,genre=?,price=?,description=?,requirements=?,cover=? WHERE id=?',[...$data,$id]);
             else query('INSERT INTO games(title,genre,price,description,requirements,cover) VALUES(?,?,?,?,?,?)',$data);
@@ -170,8 +184,13 @@ if ($_SERVER['REQUEST_METHOD']==='POST') {
         $error=$ex->getMessage();
     } catch (PDOException $ex) {
         if ($db->inTransaction()) $db->rollBack();
-        if ($ex->getCode()!=='23000') throw $ex;
-        $error='Такая запись уже существует. Проверьте почту или название игры.';
+        if ($ex->getCode()==='23000') {
+            $error='Такая запись уже существует. Проверьте почту или название игры.';
+        } else {
+            error_log('GameVolt: SQLSTATE '.$ex->getCode());
+            http_response_code(503);
+            $error='Не удалось сохранить данные. Повторите попытку позже.';
+        }
     }
 }
 

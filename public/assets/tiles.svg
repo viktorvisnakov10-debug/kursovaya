@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="216" height="216" viewBox="0 0 216 216">
+  <defs>
+    <mask id="relief">
+      <rect width="216" height="216" fill="url(#rim)"/>
+    </mask>
+    <pattern id="rim" width="72" height="72" patternUnits="userSpaceOnUse">
+      <rect width="72" height="72" fill="#aaa"/>
+      <rect x="2" y="2" width="68" height="68" rx="4" fill="#ddd"/>
+      <rect x="4" y="4" width="64" height="64" rx="4" fill="#f3f3f3"/>
+      <rect x="7" y="7" width="58" height="58" rx="4" fill="#fff"/>
+    </pattern>
+    <linearGradient id="face" x2=".32" y2="1">
+      <stop stop-color="#fff" stop-opacity=".043"/>
+      <stop offset="1" stop-opacity=".2"/>
+    </linearGradient>
+    <pattern id="edges" width="72" height="72" patternUnits="userSpaceOnUse">
+      <rect x="1" y="1" width="70" height="70" rx="4" fill="url(#face)"/>
+      <path d="M2 67V5Q2 2 5 2H67" fill="none" stroke="#fff" opacity=".056"/>
+      <path d="M3 70H67Q70 70 70 67V4" fill="none" stroke="#000" opacity=".6"/>
+      <rect x="2" y="2" width="68" height="68" rx="4" fill="none" stroke="#090a0d" stroke-width="2" opacity=".2"/>
+    </pattern>
+  </defs>
+  <g mask="url(#relief)">
+  <rect x="1" y="1" width="70" height="70" rx="4" fill="#13151a"/>
+  <rect x="73" y="1" width="70" height="70" rx="4" fill="#15171b"/>
+  <rect x="145" y="1" width="70" height="70" rx="4" fill="#111318"/>
+  <rect x="1" y="73" width="70" height="70" rx="4" fill="#17181d"/>
+  <rect x="73" y="73" width="70" height="70" rx="4" fill="#13151a"/>
+  <rect x="145" y="73" width="70" height="70" rx="4" fill="#111318"/>
+  <rect x="1" y="145" width="70" height="70" rx="4" fill="#14171b"/>
+  <rect x="73" y="145" width="70" height="70" rx="4" fill="#101216"/>
+  <rect x="145" y="145" width="70" height="70" rx="4" fill="#15171b"/>
+  <rect width="216" height="216" fill="url(#edges)"/>
+  </g>
+</svg>

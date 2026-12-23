@@ -37,9 +37,11 @@ $title=$titles[$page];
 <html lang="ru"><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title><?=e($title)?> · GameVolt</title>
-<link rel="stylesheet" href="assets/shop.css"><script src="assets/shop.js" defer></script>
+<link rel="icon" href="assets/pad.svg">
+<link rel="stylesheet" href="assets/shop.css?v=2"><script src="assets/shop.js?v=2" defer></script>
 </head>
 <body>
+<div class="voltage" aria-hidden="true"></div>
 <header><div class="wrap bar">
 <?php brand()?>
 <button class="sub mobile" id="toggle" aria-expanded="false" aria-controls="nav">Меню</button>
@@ -54,7 +56,7 @@ $title=$titles[$page];
 <?php if($uid) button('logout','Выйти',0,'home','plain');?>
 </div></div></header>
 <main class="wrap">
-<?php if ($note || $error): ?><p role="status" class="notice"><?=e($error?:$note)?></p><?php endif?>
+<?php if ($note || $error): ?><p role="<?=$error?'alert':'status'?>" class="notice <?=$error?'warning':'success'?>"><?=e($error?:$note)?></p><?php endif?>
 <?php if ($page==='home'): ?>
 <section class="hero">
 <div>
@@ -233,7 +235,7 @@ $input=$error?$_POST:($selected??[]);?>
 <a href="?p=admin">← Управление</a>
 <h1><?=$title?></h1>
 <?php form('save',$id,'edit','stack box');?>
-<?php foreach(['title'=>['Название',120],'genre'=>['Жанр',90],'price'=>['Цена, ₽',7],'cover'=>['Ссылка HTTPS на обложку',500]] as $key=>[$label,$max]):?>
+<?php foreach(['title'=>['Название',120],'genre'=>['Жанр',90],'price'=>['Цена, ₽',7],'cover'=>['Обложка (HTTPS или путь в assets/covers/)',500]] as $key=>[$label,$max]):?>
 <label><?=$label?><input name="<?=$key?>" <?=$key==='price'?'type="number" min="1" max="1000000"':''?> maxlength="<?=$max?>" required value="<?=e($input[$key]??'')?>"></label>
 <?php endforeach?>
 <label>Описание<textarea name="description" rows="4" required maxlength="4000"><?=e($input['description']??'')?></textarea></label>
@@ -254,5 +256,10 @@ $input=$error?$_POST:($selected??[]);?>
 <?php endforeach?>
 <?php else:?><h1><?=$title?></h1><a href="?p=catalog">Вернуться в каталог →</a><?php endif?>
 </main>
-<footer><div class="wrap line"><?php brand()?><span>Учебный магазин · Без реальных платежей</span><a href="?p=help">Помощь</a><time id="clock"></time></div></footer>
+<footer><div class="wrap line">
+<?php brand()?>
+<span>© <?=date('Y')?> ИП «Vishnya»</span>
+<div class="actions"><a href="?p=catalog">Каталог</a><a href="?p=help">Помощь</a></div>
+<time id="clock"></time>
+</div></footer>
 </body></html>
