@@ -170,7 +170,7 @@ if ($_SERVER['REQUEST_METHOD']==='POST') {
             if (!$price || $price<1 || $price>1000000) throw new DomainException('Допустимая цена от 1 до 1 000 000 ₽.');
             $cover=field('cover',500);
             $localCover=preg_match('~^assets/covers/[\w.-]+\.(jpg|webp|png|jpeg)$~iD',$cover)
-                && is_file(__DIR__.'/public/'.$cover);
+                && is_file(dirname($_SERVER['SCRIPT_FILENAME']).'/'.$cover);
             if (!$localCover && !(filter_var($cover,FILTER_VALIDATE_URL) && str_starts_with($cover,'https://')))
                 throw new DomainException('Укажите HTTPS-ссылку или существующую обложку из assets/covers/.');
             $data=[field('title',120),field('genre',90),$price,field('description',4000),field('requirements',4000),$cover];
